@@ -1,0 +1,8 @@
+{
+  "name": "Prince\u0027s shopping app ",
+  "description": "A beautiful local marketplace to list items for sale with customizable images, pricing, and description with offline persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
